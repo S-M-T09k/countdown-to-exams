@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const targetDate = new Date("2026-03-09T09:00:00");
+  const targetDate = new Date("2026-03-11T09:00:00");
 
   // --- DOM Elements for Main Countdown Values ---
   const elMainMonthsVal = document.getElementById("main-months-val");

@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const targetDate = new Date("2026-03-11T09:00:00");
+  const targetDate = new Date("2027-03-11T09:00:00");
 
   // --- DOM Elements for Main Countdown Values ---
   const elMainMonthsVal = document.getElementById("main-months-val");
@@ -17,10 +17,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // --- Containers and Messages ---
   const mainCountdownContainer = document.getElementById(
-    "main-countdown-container"
+    "main-countdown-container",
   );
   const totalCountersContainer = document.getElementById(
-    "total-counters-container"
+    "total-counters-container",
   );
   const countdownEndedMessage = document.getElementById("countdown-ended");
   const mainPageTitle = document.getElementById("main-title");
@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const daysInCurrentMonthOfNow = new Date(
         now.getFullYear(),
         now.getMonth() + 1,
-        0
+        0,
       ).getDate();
       d_diff += daysInCurrentMonthOfNow;
     }
